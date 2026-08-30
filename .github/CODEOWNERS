@@ -1,0 +1,7 @@
+* @founder-username @lead-dev-username
+/apps/web/components/ @frontend-dev-username
+/apps/web/app/ @frontend-dev-username
+/apps/web/lib/db/ @lead-dev-username
+/apps/web/app/api/ @lead-dev-username
+/sanity/ @lead-dev-username
+/docs/ @founder-username

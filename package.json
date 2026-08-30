@@ -1,0 +1,24 @@
+{
+  "name": "baja-live-tour",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "test": "turbo test",
+    "format": "prettier --check .",
+    "format:write": "prettier --write .",
+    "db:seed": "tsx scripts/seed.ts",
+    "db:migrate": "echo \"Configure Drizzle/Supabase before running migrations\"",
+    "db:migrate:test": "echo \"Configure TEST_DATABASE_URL before running migrations\"",
+    "db:verify": "echo \"Add database verification once migrations are configured\""
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0",
+    "typescript": "^5.5.0",
+    "prettier": "^3.3.0",
+    "tsx": "^4.16.0"
+  }
+}

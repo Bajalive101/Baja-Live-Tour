@@ -1,0 +1,80 @@
+# Canonical Folder and File Manifest
+
+The canonical export is the `baja-live-tour` folder.
+
+```text
+baja-live-tour/
+  .github/
+    workflows/
+      ci.yml
+      deploy-production.yml
+      deploy-staging.yml
+      database-migrations.yml
+      codeql.yml
+      dependency-review.yml
+      lighthouse.yml
+    CODEOWNERS
+    PULL_REQUEST_TEMPLATE.md
+    dependabot.yml
+  .vscode/
+    extensions.json
+    settings.json
+    tasks.json
+  apps/
+    web/
+      app/
+        (marketing)/
+        (booking)/
+        (account)/
+        (auth)/
+        api/
+        globals.css
+        layout.tsx
+        not-found.tsx
+      components/
+        account/
+        booking/
+        marketing/
+        shared/
+        ui/
+      hooks/
+      lib/
+        analytics/
+        auth/
+        content/
+        db/
+        email/
+        maps/
+        sanity/
+        stripe/
+        utils/
+      public/
+      styles/
+      tests/
+      types/
+      middleware.ts
+      next.config.mjs
+      package.json
+      tailwind.config.ts
+      tsconfig.json
+      vitest.config.ts
+  docs/
+    source/Bajalive-project.docx
+    CANONICAL_MANIFEST.md
+    INCONSISTENCIES.md
+    INTEGRATION_STATUS.md
+    PHASE_1_TECHNICAL_AUDIT.md
+    REQUIREMENTS_TRACE.md
+  packages/
+    config/
+    types/
+    ui/
+  sanity/
+    schemas/
+  scripts/
+  .env.example
+  .gitignore
+  package.json
+  pnpm-workspace.yaml
+  turbo.json
+```

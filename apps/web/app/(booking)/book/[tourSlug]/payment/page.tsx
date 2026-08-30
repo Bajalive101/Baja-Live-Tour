@@ -1,0 +1,12 @@
+import { BookingShell } from "@/components/booking/BookingShell";
+
+export default function BookingPaymentPage({ params }: { params: { tourSlug: string } }) {
+  return (
+    <BookingShell current=3>
+      <p className="text-sm font-bold uppercase tracking-wide text-baja-sea">Booking flow</p>
+      <h1 className="mt-3 text-3xl font-bold">Payment</h1>
+      <p className="mt-4 text-slate-700">Tour: {params.tourSlug}</p>
+      <p className="mt-3 text-slate-700">Stripe Checkout is not live. Configure real Stripe keys, products, prices, and webhooks first.</p>
+    </BookingShell>
+  );
+}

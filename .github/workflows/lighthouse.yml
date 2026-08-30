@@ -1,0 +1,10 @@
+name: Lighthouse CI
+on:
+  pull_request:
+    branches: [main]
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "Configure deployed preview URLs and LHCI token before enabling Lighthouse checks."
