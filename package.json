@@ -5,6 +5,9 @@
   "scripts": {
     "dev": "turbo dev",
     "build": "turbo build",
+    "build:web": "pnpm --filter @baja-live/web run build",
+    "dev:web": "pnpm --filter @baja-live/web run dev",
+    "start:web": "pnpm --filter @baja-live/web run start",
     "lint": "turbo lint",
     "typecheck": "turbo typecheck",
     "test": "turbo test",
